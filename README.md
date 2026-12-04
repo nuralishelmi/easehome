@@ -1,2 +1,0 @@
-# easehome
-capstone project
